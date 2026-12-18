@@ -1,0 +1,61 @@
+eGRID subregion acronym,eGRID subregion name,eGRID subregion annual CO2 equivalent total output emission rate (lb/MWh)
+SUBRGN,SRNAME,SRC2ERTA
+AKGD,ASCC Alaska Grid,"1,077.27"
+AKMS,ASCC Miscellaneous,504.854
+AZNM,WECC Southwest,"1,049.05"
+CAMX,WECC California,529.889
+ERCT,ERCOT All,"1,014.08"
+FRCC,FRCC All,"1,016.35"
+HIMS,HICC Miscellaneous,"1,158.71"
+HIOA,HICC Oahu,"1,675.22"
+MROE,MRO East,"1,679.29"
+MROW,MRO West,"1,247.43"
+NEWE,NPCC New England,563.717
+NWPP,WECC Northwest,655.407
+NYCW,NPCC NYC/Westchester,637.078
+NYLI,NPCC Long Island,"1,185.99"
+NYUP,NPCC Upstate NY,295.942
+RFCE,RFC East,762.113
+RFCM,RFC Michigan,"1,278.90"
+RFCW,RFC West,"1,251.47"
+RMPA,WECC Rockies,"1,376.78"
+SPNO,SPP North,"1,422.17"
+SPSO,SPP South,"1,254.86"
+SRMV,SERC Mississippi Valley,842.153
+SRMW,SERC Midwest,"1,622.46"
+SRSO,SERC South,"1,095.12"
+SRTV,SERC Tennessee Valley,"1,192.64"
+SRVC,SERC Virginia/Carolina,810.131
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
+,,
